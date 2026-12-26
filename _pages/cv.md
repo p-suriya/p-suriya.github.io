@@ -1,5 +1,5 @@
 ---
-layout: archive
+layout: single
 title: "CV"
 permalink: /cv/
 author_profile: true
@@ -7,58 +7,20 @@ redirect_from:
   - /resume
 ---
 
-{% include base_path %}
+[Download my full CV (PDF)](https://warwick.ac.uk/fac/sci/maths/people/staff/suriya/cv_peerawit.pdf) — November 2026.
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+## Education
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+- **PhD in Mathematics**, University of Warwick, 2026–present. Supervisor: Vadim Lozin.
+- **MSc in Mathematics (with Distinction)**, University of Warwick, 2025–2026. Dissertation: *Hamiltonian Cycles in Graphs*. Supervisor: Vadim Lozin.
+- **BSc in Mathematics (First Class Honours)**, Chiang Mai University, 2020–2024. Advisor: Supanut Chaidee.
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+## Selected awards and honours
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+- Young Researcher, 13th Heidelberg Laureate Forum (2026).
+- Gold Medal for Academic Excellence, Chiang Mai University (2025).
+- First prize for a mathematics poster, Chiang Mai University undergraduate research symposium (2024).
+- Gold Prize, Young Rising Star of Science 2023 (awarded 2024).
+- First-year Outstanding Academic Achievement Award in Science, Professor Dr. Tab Nilanidhi Foundation (2022).
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+See also my [research experience](/research/), [publications](/publications/) and [talks](/talks/).
