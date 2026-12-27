@@ -7,6 +7,8 @@ redirect_from:
   - /about.html
 ---
 
-Hi! I am a first year PhD student in Mathematics at the University of Warwick, where I am fortunate to be supervised by [Professor Vadim Lozin](https://warwick.ac.uk/fac/sci/maths/people/staff/vadim_lozin/). My research interests lie in combinatorics, particularly structural graph theory. Here is my [CV](https://warwick.ac.uk/fac/sci/maths/people/staff/suriya/cv_peerawit.pdf) (updated Nov 2026).
+Hi! I am a first year PhD student in Mathematics at the University of Warwick, where I am fortunate to be supervised by [Professor Vadim Lozin](https://warwick.ac.uk/fac/sci/maths/people/staff/vadim_lozin/). Before that, I completed my master's degree here at Warwick and my undergraduate degree at Chiang Mai University, Thailand.
+
+My research interests lie in combinatorics, particularly structural graph theory.
 
 **Email:** peerawit.suriya [at] warwick.ac.uk
