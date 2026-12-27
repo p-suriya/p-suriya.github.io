@@ -3,6 +3,7 @@ layout: single
 title: "Publications"
 permalink: /publications/
 author_profile: true
+wide_content: true
 redirect_from:
   - /publications.html
 ---
