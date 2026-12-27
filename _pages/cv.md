@@ -8,3 +8,5 @@ redirect_from:
 ---
 
 [CV](https://warwick.ac.uk/fac/sci/maths/people/staff/suriya/cv_peerawit.pdf)
+
+<iframe src="https://warwick.ac.uk/fac/sci/maths/people/staff/suriya/cv_peerawit.pdf" title="CV" width="100%" height="1000" style="display: block; border: none;"></iframe>
