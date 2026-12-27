@@ -14,7 +14,7 @@ redirect_from:
    (with Siraphob Buahong, Teeradej Kittipassorn, Jiratchaphat Nanta, and Piyashat Sripratak)  
    Submitted (2025). [arXiv:2511.22660](https://arxiv.org/abs/2511.22660).
 
-2. **The S-packing coloring of the infinite diagonal grid with S = (1, 6, 6, . . .)**  
+2. **The S-packing coloring of the infinite diagonal grid with S = (1, 6, 6, ...)**  
    (with Teeradej Kittipassorn)  
    Submitted (2025). [arXiv:2509.16573](https://arxiv.org/abs/2509.16573).
 
