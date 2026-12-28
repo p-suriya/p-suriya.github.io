@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Peerawit Suriya"
+title: "About"
 author_profile: true
 redirect_from:
   - /about/
